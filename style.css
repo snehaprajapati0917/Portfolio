@@ -1,0 +1,523 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0d0d0d; 
+  color: white;
+  /* background: linear-gradient(#111213 90%,#2690c2 );  */
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background:rgba(0,0,0,0,.8);
+  padding: 15px 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  margin: auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00bfff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  
+}
+
+nav ul li a:hover {
+  color: #00bfff;
+}
+
+/* Section */
+.section {
+  min-height: 100vh;
+  padding: 100px 10%;
+  text-align: center;
+}
+
+/* Home Section */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   background: linear-gradient(#00bfff #1a1a1a); 
+   /* background: linear-gradient(#111213 90%,#2690c2 );  */
+}
+
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1100px;
+  flex-wrap: wrap;
+}
+
+.home-content .text {
+  flex: 1;
+  text-align: left;
+}
+
+.home-content .text h2 {
+  font-size: 2.5rem;
+}
+
+.home-content .text span {
+  color: #00bfff;
+}
+
+.home-content .text p {
+  margin-top: 10px;
+  color: #ccc;
+  font-size: 30px;
+}
+
+.text{
+  position: absolute;
+  left: 200px;
+}
+
+
+.home-content .image {
+  flex: 1;
+  text-align: right;
+}
+
+.home-content .image img {
+  width: 300px;
+  /* border-radius: 50%; */
+  border: 5px solid #00bfff;
+  transition: 0.3s;
+  box-shadow:2px 5px 7px 6px  #00bfff;
+}
+
+.home-content .image img:hover {
+  transform: scale(1.05);
+}
+
+button {
+  margin-top: 15px;
+  background: #00bfff;
+  color:black;
+  padding: 12px 18px;
+  border: 2px solid  #dfecf0;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 20px;
+  box-shadow: 0 0 10px  #00bfff ;
+  font-weight: 100px;
+}
+
+button:hover {
+  background: #00bfff;
+  box-shadow: none;
+  
+}
+ .home-content .text .sci{margin: left 20%;;
+  padding: 18px 5px;
+  
+}
+.home-content .text .sci a{display:flexbox;
+padding: 70px, 25px ;
+border:transparent #e6f2f6;
+border-radius: 50%;
+font-size: 40px;
+color:#00bfff;
+margin:10px;
+width: 50px;
+background-color:none;
+
+} 
+.text .sci a :hover{
+  box-shadow:0 0 10px #00bfff;
+  cursor: pointer;
+  background-color: #ccc;
+
+}
+
+/* .home-content .txt p {
+  margin-top: 10px;
+  color: #ce2020;
+  font-size: 100px;
+} */
+.txt{
+  position: absolute;
+  left: 100px;
+}
+/* Education Section */
+/* .education
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(#00bfff #1a1a1a); 
+  } */
+.edu-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+  background: linear-gradient(#111213 90%,#2690c2 ); 
+}
+
+.edu-card {
+  background: #1b1b1b;
+  border-radius: 15px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+  transition: 0.3s;
+}
+
+.edu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.6);
+}
+
+.edu-card img {
+  width: 80%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  background-color: white;padding: 20px;
+}
+
+.edu-card h3 {
+  color: #00bfff;
+  margin-top: 15px;
+  padding: 20px;
+}
+
+.ab{border: transparent;
+box-shadow:5px 2px 2px 2px #00bfff;
+border-radius: 100px;
+padding:20;
+margin: 2px 2px 2px 2px;
+/* border-width: 2px 4px 6px 8px; */
+width: 40pc;
+height: 50px;
+background-color:black;
+font-size: 30px;}
+.home-content .txt p{ font-size: 25px;
+color: #ccc;
+  
+}
+/* Skills Section */
+/* .skills-container {
+  display:flex;
+  justify-content: center;
+  flex-wrap:wrap;
+  gap: 30px;
+  padding: 50px;
+  /* background: linear-gradient(#111213 90%,#2690c2 );  */
+/* } */
+
+/* .skill { */
+  /* background: #00bfff; */
+  /* padding: 15px 30px;
+  border-radius: 100px;
+  transition: 0.3s;
+  font-weight: 100;
+  color:white;
+  width: 10pc; 
+  border: transparent;
+  box-shadow:5px 2px 5px 2px #00bfff;
+
+   */
+
+/* }
+
+/* 🌈 Skills Section Styling */
+#skills {
+  background:linear-gradient(#00bfff #1a1a1a);
+  color: white;
+  text-align: left;
+  padding: 80px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* .ab {
+  font-size: 2em;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+  color: #00bfff;
+
+  
+} */
+
+/* 🧩 Container */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+/* 🔹 Each Skill Card */
+.skill {
+  background:  #1b1b1b;
+  padding: 25px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 5px 15px rgba(77, 172, 204, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 191, 255, 0.5);
+}
+
+/* 🏷️ Skill Name */
+.skill-name {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  color: #00bfff;
+}
+
+/* 📊 Progress Bar Background */
+.progress-bar {
+  background: rgba(11, 3, 3, 0.1);
+  border-radius: 100px;
+  overflow: hidden;
+  height: 12px;
+  align-items: center;
+}
+
+/* 🌟 Progress Fill Animation */
+.progress {
+  height: 12px;
+  border-radius: 100px;
+  background: linear-gradient(90deg, #00bfff, #13dda1);
+  width: 0;
+  animation: grow 2s ease-out forwards;
+}
+/* Skills Section */
+#skills {
+  background:  linear-gradient(#00bfff #1a1a1a);
+  color: white;
+  text-align: center;  /* centers the text */
+  padding: 80px 0;
+  font-family: 'Poppins', sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers all child elements horizontally */
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* horizontally center karega */
+  justify-content: center;
+  width: 100%;
+  margin: 50px auto;     /* top-bottom margin */
+}
+
+
+/* ⚙️ Specific Skill Levels */
+.html { width: 95%; }
+.css { width: 70%; }
+.js { width: 50%; }
+.python { width: 75%; }
+
+/* 🌀 Animation Keyframes */
+@keyframes grow {
+  from { width: 0; }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+  .skill {
+    width: 90%;
+  }
+}
+
+
+
+
+
+
+
+/* Contact */
+/* form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin: auto;
+  padding: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.font{padding: 20px;
+;}
+.font p{color: white
+;} */
+/* Contact Section */
+/* .contact-info {
+  margin-top: 30px;
+  text-align: center;
+  line-height: 2;
+}
+
+.contact-info i {
+  color: #00bfff;
+  margin-right: 10px;
+  font-size: 1.3rem;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-info a:hover {
+  color: #00bfff;
+} */
+/* Contact Section */
+#contact {
+  background-color: #0d0d0d;
+  border-top: 2px solid #00bfff;
+  padding: 60px 20px;
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+}
+
+#contact h2 {
+  color: #00bfff;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.contact-info1{
+  height: 400px;
+  width: 100vw;
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  
+}
+
+.contact-info {
+  text-align: left;
+  margin-top: 20px;
+  line-height: 2.5;
+  align-self: center;
+  height: 300px;
+  width: 400px;
+  
+}
+
+.contact-info p {
+  margin: 10px 0;
+background-color:black;
+border-radius: 10px;
+border: 2px solid #00bfff;
+
+}
+
+.contact-info i {
+  color: #00bfff;
+  margin-right: 12px;
+  font-size: 1.6rem;
+  transition: 0.3s ease;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #00bfff;
+}
+
+.contact-info i:hover {
+  transform: scale(1.2);
+  color: #00ffff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #111;
+  padding: 20px 0;
+  color: #888;
+}
+
+/* Responsive */
+@media (max-width: 768px) 
+{
+  .home-content
+   {
+    flex-direction: column;
+    text-align: center;
+  }
+  .home-content .image
+   {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .home-content .image img
+   {
+    width: 200px;
+}
+ }
+
+ .nav ul li{
+    border:2px solid transparent;
+ }
+ .nav ul li a:hover{
+    border:5px solid white;
+    padding: 5px;
+   box-shadow:  2px 2px 2px 2px white;
+   border-radius: 8px;
+   
+}
+
+
+ 

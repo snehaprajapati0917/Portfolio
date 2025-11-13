@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BzZ5Vx0Y6KDAdM8YGtD4R5Gk5O+gPZz+vR1FZC7cJ0IhQv5bKf5Q1L1r2Cz+o2P6w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"   />
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">Portfolio</h1>
+      <div class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section home">
+    <div class="home-content">
+      <div class="text">
+
+        <h2>Hello, I'm <span>Sneha Prajapati</span></h2><br>
+        <!-- <p style ="font-size:40"> Frontend Developer(Trainar)</style></p> -->
+        <p>I'm a BCA student and a passionate Web Developer.</p>
+        <button onclick="scrollToSection('contact')">Hire Me</button>
+
+        <div class="sci">
+          <a href="#"><i class='bx bxl-whatsapp'></i></a>
+          <a href="#"><i class='bx bx-envelope'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+        </div>
+        <!-- <div class="sci">
+
+          <a href="#"><i class='bx bxl-whatsapp'></i></a>
+          <a href="#"><i class='bx bx-envelope'></i></a>
+          <a href="#"><i class='bx bxl-linkedin' ></i></a>
+          <a href="#"><i class='bx bxl-github' ></i></a>
+         </div> -->
+
+      </div>
+
+      <!-- <div class="sci">
+         <a href="#"><i class='bx bxl-whatsapp'></i></a>
+         <a href="#"><i class='bx bx-envelope'></i></a>
+         <a href="#"><i class='bx bxl-linkedin' ></i></a>
+          <a href="#"><i class='bx bxl-github' ></i></a>
+      </div>   -->
+      <div class="image">
+        <img src="img/sneha.jpg" alt="Profile Photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="ab">About Me</h2>
+    </div>
+    <div class="home-content">
+      <div class="txt">
+        <p>
+          I’m passionate about creating modern and user-friendly websites.<br>
+          I love learning new technologies and improving my coding skills every day.
+        </p>
+      </div>
+      <div class="image">
+        <img src="img/sneha.jpg " alt="photo">
+      </div>
+      </p>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <h2 class="ab">My Education Qualification</h2>
+    </div>
+    <div class="edu-container">
+      <div class="edu-card">
+        <img src="img/hsc logo.png" alt="SSC">
+        <h3>SSC</h3>
+        <p>Completed 10th Standard with excellent grades and strong academic foundation.</p>
+      </div>
+      <div class="edu-card">
+        <img src="img/hsc logo.png" alt="HSC">
+        <h3>HSC</h3>
+        <p>Completed Higher Secondary Education with a commerce stream.</p>
+      </div>
+      <div class="edu-card">
+        <img src="img/sardar-patel-university-logo.png" alt="SPU">
+        <h3>BCA (SPU)</h3>
+        <p>Currently pursuing Bachelor of Computer Applications at Sardar Patel University.</p>
+      </div>
+    </div>
+      
+  </section>
+
+
+  <!-- Skills Section -->
+  <!-- <section id="skills" class="section">
+    <h2 class="ab">My Skills</h2></div>
+    <div class="skills-container">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div> -->
+  <!-- <div class="skill">SQL</div> -->
+  <!-- </div> -->
+  <!-- </section>  -->
+  <section id="skills" class="section">
+    <h2 class="ab">My Skills</h2>
+    <div class="skills-container">
+
+      <div class="skill">
+        <span class="skill-name">HTML</span>
+        <div class="progress-bar">
+          <div class="progress html"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span class="skill-name">CSS</span>
+        <div class="progress-bar">
+          <div class="progress css"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span class="skill-name">JavaScript</span>
+        <div class="progress-bar">
+          <div class="progress js"></div>
+        </div>
+      </div>
+
+      <!-- Uncomment to add more skills -->
+      <!--
+    <div class="skill">
+      <span class="skill-name">Python</span>
+      <div class="progress-bar">
+        <div class="progress python"></div>
+      </div>
+    </div>
+    -->
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="cme">
+      <h2 class="ab">Contact Me</h2>
+    </div>
+    <div class="contact-info1">
+      <div class="contact-info">
+        <p><i class='bx bxl-whatsapp'></i> <a href="https://wa.me/919999999999" target="_blank">‪+91 99999 99999‬</a>
+        </p>
+        <p><i class='bx bx-envelope'></i> <a href="mailto:sneha@example.com">snehaprajapati0917@gmail.com</a></p>
+        <p><i class='bx bxl-github'></i> <a href="https://github.com/yourgithub" target="_blank">snehaprajapati0917</a>
+        </p>
+        <p><i class='bx bxl-linkedin'></i> <a href="https://linkedin.com/in/yourlinkedin" target="_blank">Sneha
+            Prajapati</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sneha Prajapati | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
