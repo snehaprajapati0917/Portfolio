@@ -479,7 +479,7 @@ footer {
     border-radius: 50%;
   }
 
-  /* Contact Section */
+  /* Contact Section
   .contact-info1 {
     height: auto;
     flex-direction: column;
@@ -502,7 +502,7 @@ footer {
     padding-left: 20px;
     padding-right: 20px;
   }
-}
+} */
 
 
 /* Extra small screens */
@@ -585,4 +585,46 @@ footer {
   width: 80%;
 
   box-shadow: 0 0 12px #00bfff;
+}
+/* ----------------- MOBILE RESPONSIVE ----------------- */
+@media (max-width: 600px) {
+
+  #contact {
+    padding: 40px 15px;
+  }
+
+  .contact-info1 {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .contact-info {
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px 2px #00bfff;
+    border-radius: 15px;
+  }
+
+  .contact-info p {
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 40px;
+    background-color: #1a1a1a;
+    box-shadow: 2px 2px 2px #00bfff;
+  }
+
+  .contact-info i {
+    font-size: 1.4rem;
+    margin-right: 8px;
+  }
+
+  .contact-info a {
+    font-size: 1rem;
+  }
 }
