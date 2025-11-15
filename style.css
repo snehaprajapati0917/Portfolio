@@ -426,7 +426,7 @@ footer {
  {
   /* Navbar Hide */
   nav ul {
-    display: none;
+    display: flex;
   }
 
   /* Home Layout */
@@ -438,7 +438,7 @@ footer {
   .text {
     position: static;      /* 👈 remove absolute */
     left: 0;
-    text-align: center;
+    text-align: left;
     margin-top: 20px;
   }
 
