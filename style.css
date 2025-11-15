@@ -214,10 +214,11 @@ margin: 2px 2px 2px 2px;
 width: 40pc;
 height: 50px;
 background-color:black;
-font-size: 30px;}
+font-size: 30px;
+}
+
 .home-content .txt p{ font-size: 25px;
 color: #ccc;
-  
 }
 /* 🌈 Skills Section Styling */
 #skills {
@@ -266,7 +267,7 @@ color: #ccc;
 
 /* 📊 Progress Bar Background */
 .progress-bar {
-  background: rgba(11, 3, 3, 0.1);
+ background: rgba(211, 173, 173, 0.1); 
   border-radius: 100px;
   overflow: hidden;
   height: 12px;
@@ -280,6 +281,7 @@ color: #ccc;
   background: linear-gradient(90deg, #00bfff, #13dda1);
   width: 0;
   animation: grow 2s ease-out forwards;
+  border: 2px solid #ccc;
 }
 /* Skills Section */
 #skills {
@@ -353,13 +355,13 @@ color: #ccc;
   margin-top: 20px;
   line-height: 2.5;
   align-self: center;
-  height: 380px;
+  height: 340px;
   width: 400px;
   /* border: 2px solid #00bfff; */
   border-radius: 10%;
   box-shadow:0 0 10px 2px #00bfff;
   display: inline-flexbox;
-  padding: 20px;
+  padding: 20px 30px;
   padding-left: 30px;
   padding-right: 30px;
   ;
@@ -416,35 +418,51 @@ footer {
   color: #888;
 }
 
-/* Responsive */
-@media (max-width: 768px) 
-{
-  .home-content
-   {
+/* Responsive — Mobile */
+@media (max-width: 768px) {
+  nav ul {
+    display: none; /* mobile menu hide */
+  }
+
+  .home-content {
+    text-align: center;
     flex-direction: column;
+  }
+
+  .text {
     text-align: center;
   }
-  .home-content .image
-   {
-    text-align: center;
-    margin-top: 20px;
+
+  .image img {
+    width: 220px;
   }
-  .home-content .image img
-   {
-    width: 200px;
-}
- }
 
- .nav ul li{
-    border:2px solid transparent;
- }
- .nav ul li a:hover{
-    border:5px solid white;
-    padding: 5px;
-   box-shadow:  2px 2px 2px 2px white;
-   border-radius: 8px;
-   
+  .section {
+    padding: 80px 5%;
+  }
+
+  .contact-info {
+    width: 90%;
+  }
 }
 
+/* Extra small screens */
+@media (max-width: 480px) {
+  .text h2 {
+    font-size: 1.8rem;
+  }
 
- 
+  .text p {
+    font-size: 18px;
+  }
+
+  .sci a i {
+    font-size: 28px;
+  }
+}
+
+@keyframes grow {
+  from { width: 0; }
+}
+
+  
